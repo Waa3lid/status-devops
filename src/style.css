@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; background: #f4f4f9; padding: 20px; }
+.card { background: white; padding: 15px; margin-bottom: 10px; border-radius: 5px; display: flex; justify-content: space-between;}
+.operational { color: green; font-weight: bold; }
+.degraded { color: orange; font-weight: bold; }
+.unavailable { color: red; font-weight: bold; }
